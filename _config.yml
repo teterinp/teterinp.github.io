@@ -1,0 +1,6 @@
+title: Pavel Teterin
+description: Associate Professor of Finance at The University of Toledo. Research on derivatives markets, investor attention and monitoring, and debt pricing.
+url: https://www.pavelteterin.com
+markdown: kramdown
+exclude:
+  - README.md

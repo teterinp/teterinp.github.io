@@ -1,0 +1,18 @@
+---
+layout: default
+title: Seminar Series
+---
+<h1>UT Finance Seminar Series</h1>
+<p class="lead">{{ site.data.seminars.intro | replace: "email me", '<a href="mailto:contact@pavelteterin.com">email me</a>' }}</p>
+
+{% for t in site.data.seminars.terms %}
+<section class="term">
+  <h2>{{ t.term }}</h2>
+  {% for s in t.talks %}
+  <div class="talk">
+    <div class="when">{{ s.when }}</div>
+    <div><div class="who">{{ s.speaker }}</div>{% if s.title != "" %}<div class="what">{{ s.title }}</div>{% endif %}</div>
+  </div>
+  {% endfor %}
+</section>
+{% endfor %}

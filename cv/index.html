@@ -1,0 +1,44 @@
+---
+layout: default
+title: CV
+---
+<h1>CV</h1>
+<dl class="facts">
+  <dt>Current position</dt><dd>Associate Professor of Finance, The University of Toledo</dd>
+  <dt>Research areas</dt><dd>Derivatives markets, investor attention and monitoring, and debt pricing</dd>
+  <dt>Education</dt><dd><ul><li>PhD in Finance, The University of Alabama, 2018</li><li>MS in Finance, The University of Alabama, 2013</li><li>BS in Mathematics and BBA in Finance, University of Montevallo, 2012</li></ul></dd>
+  <dt>Last updated</dt><dd>December 2026</dd>
+</dl>
+<a class="button" href="{{ '/assets/teterin_cv.pdf' | relative_url }}" download>Download CV (PDF)</a>
+
+<div class="pdf" id="pdf" data-src="{{ '/assets/teterin_cv.pdf' | relative_url }}">
+  <p class="status" id="pdfstatus">Loading the CV…</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+<script>
+(function(){
+  var box = document.getElementById('pdf'), status = document.getElementById('pdfstatus');
+  var src = box.dataset.src;
+  if (!window.pdfjsLib) { status.innerHTML = 'The preview could not load. <a href="' + src + '">Open the PDF</a>.'; return; }
+  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
+  pdfjsLib.getDocument(src).promise.then(function(pdf){
+    status.remove();
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var chain = Promise.resolve();
+    for (var n = 1; n <= pdf.numPages; n++) (function(n){
+      chain = chain.then(function(){ return pdf.getPage(n); }).then(function(page){
+        var w = Math.min(box.clientWidth - 36, 820);
+        var base = page.getViewport({ scale: 1 });
+        var vp = page.getViewport({ scale: (w / base.width) * dpr });
+        var c = document.createElement('canvas');
+        c.width = vp.width; c.height = vp.height;
+        c.setAttribute('aria-label', 'CV page ' + n + ' of ' + pdf.numPages);
+        c.setAttribute('role', 'img');
+        box.appendChild(c);
+        return page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+      });
+    })(n);
+  }).catch(function(){ status.innerHTML = 'The preview could not load. <a href="' + src + '">Open the PDF</a>.'; });
+})();
+</script>

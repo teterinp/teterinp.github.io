@@ -1,0 +1,23 @@
+---
+layout: default
+title: Research
+---
+<h1>Research</h1>
+
+<h2>Working Papers</h2>
+{% for p in site.data.papers %}{% if p.status == "working" %}
+<article class="paper">
+  <h3>{{ p.title }}</h3>
+  {% if p.coauthors != "" %}<p class="cite"><span class="with">With {{ p.coauthors }}.</span></p>{% endif %}
+  {% if p.abstract != "" %}<details><summary>Abstract</summary><p>{{ p.abstract }}</p></details>{% endif %}
+</article>
+{% endif %}{% endfor %}
+
+<h2>Published and Forthcoming Articles</h2>
+{% for p in site.data.papers %}{% if p.status == "published" %}
+<article class="paper">
+  <h3>{{ p.title }}</h3>
+  <p class="cite">{% if p.coauthors != "" %}<span class="with">With {{ p.coauthors }}.</span> {% endif %}<i>{{ p.journal }}</i>{% assign first = p.details | slice: 0 %}{% if first == "(" or "0123456789" contains first %} {{ p.details }}{% else %}, {{ p.details }}{% endif %}.{% if p.doi != "" %} <a href="{{ p.doi }}">{{ p.doi | remove: "https://" }}</a>{% endif %}</p>
+  {% if p.abstract != "" %}<details><summary>Abstract</summary><p>{{ p.abstract }}</p></details>{% endif %}
+</article>
+{% endif %}{% endfor %}

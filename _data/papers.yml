@@ -1,0 +1,77 @@
+- status: working
+  title: 'Anatomy of Exits: Exploring the Negative Sentiment of Mutual Funds'
+  coauthors: Collin Gilstrap, Alex Petkevich, and Ralitsa Petkova
+  journal: ''
+  details: ''
+  doi: ''
+  abstract: We examine whether exits of mutual funds contribute additional information to the market, after controlling for public bearish sentiment provided by sophisticated traders such as short-sellers. First, we show that while the exits are aligned with the short-selling sentiment on average, their trading patterns diverge for large and liquid stocks. Second, we establish that the return predictability of exits is driven by short-term funds, and exits become relatively more informative when public negative sentiment is high. The relative contribution of exits is more pronounced among large, value, and liquid firms. Finally, the predictive ability of the exits stems from fundamentals.
+- status: working
+  title: Implied Volatility of Mutual Fund Holdings as a Measure of Manager Skill
+  coauthors: ''
+  journal: ''
+  details: ''
+  doi: ''
+  abstract: Using option-implied volatilities and betas of mutual fund holdings, implied volatility of a market index, and portfolio weights of the holdings, I construct a measure that reflects the idiosyncratic component of mutual fund implied volatility. Consistent with the intuition that mutual fund managers must take on idiosyncratic risk to outperform their benchmarks, my measure also captures the skill of the managers. Sorting mutual funds each month into five portfolios based on their 30-day implied idiosyncratic volatility, I show that the high-low portfolio generates an annualized four-factor alpha of 5.65% based on gross returns over the subsequent month. As a forward-looking measure, implied idiosyncratic volatility reflects the dimension of fund manager skill not previously captured by other popular measures and predicts fund performance as far as 15 months into the future.
+- status: published
+  title: Distracted Banks and Corporate Bond Pricing
+  coauthors: Alex Petkevich
+  journal: Journal of Business Finance & Accounting
+  details: forthcoming
+  doi: ''
+  abstract: 'We isolate the monitoring role of banks from their certification role and find that a decrease in bank attention creates negative externalities in the corporate bond market. Our measure of bank attention relies on exogenous shocks to unrelated parts of bank loan portfolios. Firms with distracted bank lenders have higher credit spreads, particularly when default risk and information asymmetry are high. Bondholders shielded by bond covenants against adverse actions of bank lenders respond to bank distraction more strongly than less protected bondholders, suggesting that bank distraction operates through two partially offsetting channels: the monitoring channel and the private information channel.'
+- status: published
+  title: 'Distracted Shareholders, Information Asymmetry, and Capital Markets: Evidence from the REIT Industry'
+  coauthors: Collin Gilstrap, Alex Petkevich, and Ozcan Sezer
+  journal: Journal of Financial Research
+  details: (2026)
+  doi: https://doi.org/10.1111/jfir.70065
+  abstract: We examine the impact of institutional monitoring on capital markets in an asset class with inherently low opportunity for agency risk. Despite the REIT industry's transparency, insufficient institutional oversight can produce adverse market outcomes. To capture shareholder distraction, we adapt the Kempf et al. (2017) measure to REITs, exploiting attention‐grabbing shocks to non‐REIT firms in institutional portfolios. We show that institutional investor distraction leads to higher levels of information asymmetry. In equity markets, we see more frequent stock price crashes and other negative tail events for firms lacking institutional investor attention. In corporate debt markets, these firms have higher credit spreads and lower credit ratings. Our results provide evidence that even a highly transparent sector with low agency risk is not immune to agency conflicts when institutional monitoring is scarce.
+- status: published
+  title: Options Trading Imbalance, Cash-Flow News, and Discount-Rate News
+  coauthors: Doina Chichernea, Kershen Huang, and Alex Petkevich
+  journal: Journal of Empirical Finance
+  details: '77 (2024): 101491'
+  doi: https://doi.org/10.1016/j.jempfin.2024.101491
+  abstract: Using publicly available information on option volume totals, we develop new measures of directional option-to-stock (O/S) trading volume imbalance. The novel measures are strongly related to the cash-flow (CF) and discount-rate (DR) news components of unexpected stock returns and consistently predict future abnormal performance. While options markets respond more strongly to CF news than do equity markets, they still do not fully incorporate CF news into prices and therefore lead to returns predictability. This underreaction phenomenon is of smaller magnitude when the options market response is stronger and when short-sale constraints are less binding.
+- status: published
+  title: Lever Up! An Analysis of Options Trading in Leveraged ETFs
+  coauthors: Collin Gilstrap, Alex Petkevich, and Kainan Wang
+  journal: Journal of Futures Markets
+  details: '44 (2024): 986–1002'
+  doi: https://doi.org/10.1002/fut.22502
+  abstract: We examine options trading in leveraged Exchange‐Traded Funds (ETFs) and their impact on the performance of the underlying funds. Using implied volatility innovations in call and put options, we demonstrate that option signals from leveraged ETFs are robust predictors of the underlying ETFs' performance. While both levered and unlevered option signals forecast ETF returns, the levered signal is more pronounced in both magnitude and relevance. This predictivity power primarily stems from inverse leveraged ETFs and during economic downturns. Furthermore, we use the leveraged ETF option signals to develop a trading strategy that produces an average abnormal performance of 1.13% per month.
+- status: published
+  title: The Information in Global Interest Rate Futures Contracts
+  coauthors: Robert Brooks, Brandon Cline, and Yu You
+  journal: Journal of Futures Markets
+  details: '42 (2022): 1135–1166'
+  doi: https://doi.org/10.1002/fut.22323
+  abstract: We investigate information contained in the term structure of interest rate futures contracts in the United States, Eurozone, UK, and Switzerland. We find that current forward‐spot differentials often predict return premiums and, especially, future spot rates. This predictability follows time‐series patterns common to all four markets, except around crises. Macroeconomic indicators are important determinants of predictability within and between markets. One common factor captures a significant portion of variation in predictability. No single market has a dominant share of macroeconomic indicators linked with the common predictability factor. Inflation and exchange rates arise as the most important determinants of the common factor.
+- status: published
+  title: REIT Debt Pricing and Ownership Structure
+  coauthors: Collin Gilstrap, Alex Petkevich, and Ozcan Sezer
+  journal: Journal of Real Estate Finance and Economics
+  details: '64 (2022): 546–589'
+  doi: https://doi.org/10.1007/s11146-020-09806-0
+  abstract: 'We show that ownership by institutional investors with increased incentives to monitor decreases the cost of both public and private debt in the REIT industry. Our study focuses on four types of “incentivized” investors: long-horizon institutional investors, public pension funds, institutions with significant portfolio allocations to particular REITs (motivated institutional owners), and institutional investors that specialize in REITs. In addition, we confirm our findings using a composite index that incorporates only that part of incentivized ownership that is free from the effects of total institutional ownership. Finally, we provide evidence that some of the empirical relationships that we observe can be attributed to monitoring effects and cannot be entirely explained by the intentional selection of REITs with low agency risk into institutional portfolios.'
+- status: published
+  title: 'Striking Up with the In Crowd: When Option Markets and Insiders Agree'
+  coauthors: Collin Gilstrap and Alex Petkevich
+  journal: Journal of Banking and Finance
+  details: '120 (2020): 105963'
+  doi: https://doi.org/10.1016/j.jbankfin.2020.105963
+  abstract: We study whether the trading behavior of corporate insiders provides additional information to the market, after controlling for the public information integrated by sophisticated investors. First, we establish that insiders and option market participants trade in the same direction on average. Second, we show that insider trading is relatively more informed when the option market sentiment is positive. The marginal information content of insider trades is higher for firms with higher levels of information asymmetry and during time periods when future economic conditions are less certain.
+- status: published
+  title: Samuelson Hypothesis, Arbitrage Activity, and Futures Term Premiums
+  coauthors: Robert Brooks
+  journal: Journal of Futures Markets
+  details: '40 (2020): 1420–1441'
+  doi: https://doi.org/10.1002/fut.22128
+  abstract: The Samuelson hypothesis asserts that futures volatility increases as maturity decreases. On the basis of 10 US commodity futures and by capturing the dynamics of the futures volatility terms structure with three factors, we show that in most markets the slope factor is strongly negative in certain periods and at best only weakly negative in other periods. High inventory levels are found to correspond to flatter volatility term structures in seven futures. This finding is consistent with the linkage between carry arbitrage and the Samuelson hypothesis. We also find that a flatter volatility term structure corresponds to lower absolute futures term premiums.
+- status: published
+  title: Smooth Volatility Shifts and Spillovers in U.S. Crude Oil and Corn Futures Markets
+  coauthors: Robert Brooks and Walter Enders
+  journal: Journal of Empirical Finance
+  details: '38 (2016): 22–36'
+  doi: https://doi.org/10.1016/j.jempfin.2016.05.005
+  abstract: Recent developments in biofuel technologies have resulted in heightened linkages between the petroleum and agricultural sectors. As such, a large price and/or volatility shift experienced in one sector is now more likely to spill-over into the other. In trying to capture the interrelations present in the two markets, we take seriously the importance of properly modeling smooth structural shifts. We incorporate trigonometric functions into a multivariate GARCH model of crude and corn futures prices in order to obtain the empirical volatility response functions and the time-varying correlation coefficient. Although both short-term and long-term futures exhibit shifts in the mean and volatility, volatility shifts do not manifest themselves in the same manner for different maturities. This indicates that the term structure of futures volatility changes over time.
